@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Memory Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="title">Memory Game</h1>
+    <button id="restartBtn" class="btn">Restart</button>
+  </header>
+
+  <main>
+    <section class="game-info">
+      <p>Moves: <span id="moveCount">0</span></p>
+      <p>Matches: <span id="matchCount">0</span> / 8</p>
+    </section>
+
+    <section id="gameBoard" class="game-board">
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
